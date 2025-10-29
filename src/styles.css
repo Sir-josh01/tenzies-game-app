@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(2, 2, 46);
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  font-size: 2.3rem;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.instruction {
+  text-align: center;
+  width: 80%;
+  font-size: 1.3rem;
+  margin: 1px 0 30px 0;
+}
+
+main {
+  background-color: antiquewhite;
+  height: 600px;
+  width: 100%;
+  border-radius: 8px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  border: 3px solid;
+  align-items: center;
+}
+
+.dice-container {
+  display: grid;
+  grid-template: auto auto / repeat(5, 1fr);
+  gap: 30px;
+  width: 100%;
+  /* border: 3px solid; */
+  margin-bottom: 7rem;
+}
+
+.die-face {
+  height: 80px;
+  width: 70px;
+  font-weight: bold;
+  box-shadow: 8px 2px 2px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.die-num {
+  font-size: 2rem;
+  /* color: red; */
+  padding: 20px;
+}
+
+.roll-dice {
+  background-color: rgb(75, 8, 245);
+  color: white;
+  height: 60px;
+  width: 150px;
+  padding: 10px;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  font-family: papyrus;
+  cursor: pointer;
+}
+
+.roll-dice:focus {
+  outline: none;
+}
+.roll-dice:active {
+  box-shadow: inset 5px 5px 10px 3px rgba(0, 0, 0, .7);
+} 
