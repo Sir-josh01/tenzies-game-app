@@ -1,5 +1,5 @@
 import React, {useState, useEffect} from 'react'
-import  './styles.css'
+import  './App.css'
 import Die from './Die.jsx';
 
 
@@ -72,14 +72,16 @@ const diceElement = dice.map(die => (
 
   return (
     // {}
-    <main>
-      <h1 className='title'>Tenzies</h1>
-      <p className="instruction">Roll until all dice are the same. Click each die to freeze it at it's current value between rools</p>   
-      <div className='dice-container'>
-        {diceElement}
-      </div>
-      <button className='roll-dice' onClick={rollDice}>{tenzies ?"New Game" : "Roll"}</button>
-    </main>
+    <div className='outer-container'>
+      <main>
+        <h1 className='title'>Tenzies</h1>
+        <p className="instruction">Roll until all dice are the same. Click each die to freeze it at it's current value between rools</p>   
+        <div className='dice-container'>
+          {diceElement}
+        </div>
+        <button className='roll-dice' onClick={rollDice}>{tenzies ?"New Game" : "Roll"}</button>
+      </main>
+    </div>
   )
 }
 
