@@ -8,6 +8,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: './react-tenzies-game',
+  base: "/react-tenzies-game",
 
 })
